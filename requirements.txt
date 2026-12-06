@@ -1,0 +1,15 @@
+# Analysis script and OECD workbook mapping
+pandas
+openpyxl
+
+# Imports used by the original exploratory notebook
+numpy
+matplotlib
+
+# Corrected notebook display and reproducible execution
+ipython
+ipykernel
+nbconvert
+
+# Executable SQL analytics
+duckdb==2.0.1
